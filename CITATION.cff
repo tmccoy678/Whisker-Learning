@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software or computational screen, cite it using the metadata below."
+title: "Gray Matter + Whiskers: A consequence-driven conductive-medium screen"
+type: software
+authors:
+  - family-names: "Westfall-McCoy"
+    given-names: "Taylor"
+repository-code: "https://github.com/tmccoy678/Whisker-Learning"
+license: "MIT"
+version: "0.1.0"
+date-released: "2026-12-21"
+abstract: >-
+  A normalized MATLAB screen in which optical-whisker actions influence growth
+  in a cell-free conductive lattice and consequence-driven action values adapt
+  across 200 trials with one simulated lesion.
